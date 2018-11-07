@@ -1,4 +1,4 @@
 Welcome to the WikiTest wiki!
 
 
-![](https://www.pexels.com/photo/scenic-view-of-beach-248797/)
+![test](https://support.squarespace.com/hc/article_attachments/115009132068/edit-image-block.png)
